@@ -1,1 +1,0 @@
-[Next Page: Setup](https://github.com/dereklopes/SJSUideasHub-Backend/wiki/Setup)

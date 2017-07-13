@@ -14,3 +14,5 @@ If you want to contribute, check out and clone the source code at https://github
 Check out projects and issues on github to find things to work on.
 
 Create a pull request after doing significant work!
+
+[Next Page: Setup](https://github.com/dereklopes/SJSUideasHub-Backend/wiki/Setup)

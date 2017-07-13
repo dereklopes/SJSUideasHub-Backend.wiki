@@ -1,1 +1,1 @@
-`https://github.com/dereklopes/SJSUideasHub-Backend/wiki/Setup`
+[Next Page: Setup](https://github.com/dereklopes/SJSUideasHub-Backend/wiki/Setup)

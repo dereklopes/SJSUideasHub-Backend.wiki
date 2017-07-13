@@ -1,0 +1,52 @@
+# Introduction
+This is a brief development environment setup process for Linux/Mac based machines. This will allow you to make and test local changes to the code.
+
+# Dependencies
+This project uses python version 2.7 and PIP. Have these installed (preferably through a repository manager) before setting up the project.
+
+# Virtual Environment
+The best way to run the project is in a virtual environment.
+Run these commands to get set one set up:
+```
+# Install virtualenv
+sudo pip install virtualenv
+# Create a new virtualenv
+virtualenv YourEnvName
+# Activate the virtualenv
+cd YourEnvEame
+source bin/activate
+# Clone the source code
+git clone https://github.com/dereklopes/SJSUideasHub-Backend.git
+# Install project requirements
+cd SJSUideasHub-Backend/
+pip install -r requirements.txt
+```
+
+# Database
+We use MySQL. Currently there are no version requirements, so just use the latest. Have it up and running on localhost and default port.
+
+Set up a root user with whatever password. We recommend '123' for our testing environment.
+
+A dump of a testing database is included in the source code. You can create a new database based on this on your machine:
+```
+cd <YourEnvName>/SJSUideasHub-Backend
+mysql -u root 'derkle$ideashub' -p < ideashub.sql
+```
+
+From here, make sure django is configured correctly for your database, username, and password:
+
+1. Open SJSUideasHub-Backend/IdeasHubProject/settings.py
+2. Navigate to DATABASES
+3. Set the name to 'derkle$ideashub' (or whatever you imported the DB as)
+4. Set your user and password
+
+If you change any of the above remember to revert them before submitting a pull request.
+
+We recommend also setting up a DB management tool like sequel pro.
+
+# Running the server
+After setup, you can run the server by going to your virtual environment and activating it. Once activated, run:
+```
+cd SJSUideasHub-Backend
+python manage.py runserver
+```

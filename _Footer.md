@@ -1,0 +1,1 @@
+`https://github.com/dereklopes/SJSUideasHub-Backend/wiki/Setup`

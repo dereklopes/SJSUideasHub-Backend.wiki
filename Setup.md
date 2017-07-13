@@ -50,3 +50,5 @@ After setup, you can run the server by going to your virtual environment and act
 cd SJSUideasHub-Backend
 python manage.py runserver
 ```
+
+[Next Page: Objects and Models](https://github.com/dereklopes/SJSUideasHub-Backend/wiki/Objects-Models)

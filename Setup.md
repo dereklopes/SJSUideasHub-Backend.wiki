@@ -11,6 +11,14 @@ Installation may differ from system to system. Be sure to install mysql-server a
 
 Set up a root user with whatever password. We recommend '123' for our testing environment.
 
+From here, log into the MySQL CLI and create a new database:
+```
+mysql -u root -p
+# Enter password:
+CREATE DATABASE derkle$ideashub;
+```
+The DB name can be customized as long as you use that throughout the rest of your settings.
+
 A dump of a testing database is included in the source code. You can create a new database based on this on your machine:
 ```
 cd <YourEnvName>/SJSUideasHub-Backend

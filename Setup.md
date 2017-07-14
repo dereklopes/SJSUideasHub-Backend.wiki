@@ -7,7 +7,7 @@ This project uses python version 2.7 and PIP. Have these installed (preferably t
 # Database
 We use MySQL. Currently there are no version requirements, so just use the latest. Have it up and running on localhost and default port. **This must be done before installing pip requirements**
 
-Installation may differ from system to system. Be sure to install '''mysql-server''' and '''libmysqlclient-dev''' or the equivalent packages for your system.
+Installation may differ from system to system. Be sure to install mysql-server and mysql-config or the equivalent packages for your system.
 
 Set up a root user with whatever password. We recommend '123' for our testing environment.
 

@@ -4,26 +4,10 @@ This is a brief development environment setup process for Linux/Mac based machin
 # Dependencies
 This project uses python version 2.7 and PIP. Have these installed (preferably through a repository manager) before setting up the project.
 
-# Virtual Environment
-The best way to run the project is in a virtual environment.
-Run these commands to get set one set up:
-```
-# Install virtualenv
-sudo pip install virtualenv
-# Create a new virtualenv
-virtualenv YourEnvName
-# Activate the virtualenv
-cd YourEnvEame
-source bin/activate
-# Clone the source code
-git clone https://github.com/dereklopes/SJSUideasHub-Backend.git
-# Install project requirements
-cd SJSUideasHub-Backend/
-pip install -r requirements.txt
-```
-
 # Database
-We use MySQL. Currently there are no version requirements, so just use the latest. Have it up and running on localhost and default port.
+We use MySQL. Currently there are no version requirements, so just use the latest. Have it up and running on localhost and default port. **This must be done before installing pip requirements**
+
+Installation may differ from system to system. Be sure to install '''mysql-server''' and '''libmysqlclient-dev''' or the equivalent packages for your system.
 
 Set up a root user with whatever password. We recommend '123' for our testing environment.
 
@@ -43,6 +27,25 @@ From here, make sure django is configured correctly for your database, username,
 If you change any of the above remember to revert them before submitting a pull request.
 
 We recommend also setting up a DB management tool like sequel pro.
+
+# Virtual Environment
+The best way to run the project is in a virtual environment.
+Run these commands to get set one set up:
+```
+# Install virtualenv
+sudo pip install virtualenv
+# Create a new virtualenv
+virtualenv YourEnvName
+# Activate the virtualenv
+cd YourEnvEame
+source bin/activate
+# Clone the source code
+git clone https://github.com/dereklopes/SJSUideasHub-Backend.git
+# Install project requirements
+cd SJSUideasHub-Backend/
+pip install -r requirements.txt
+```
+If you get errors for MySQL-pyhton install, make sure your MySQL database is running and you have mysql-config installed.
 
 # Running the server
 After setup, you can run the server by going to your virtual environment and activating it. Once activated, run:

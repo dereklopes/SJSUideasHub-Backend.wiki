@@ -17,4 +17,4 @@ Create a pull request after doing significant work!
 
 
 
-[Next Page: Setup](https://github.com/dereklopes/SJSUideasHub-Backend/wiki/Setup)
+[Next Page: Setup (Linux/Mac)](https://github.com/dereklopes/SJSUideasHub-Backend/wiki/Setup)

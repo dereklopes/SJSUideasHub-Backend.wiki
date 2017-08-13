@@ -55,11 +55,24 @@ pip install -r requirements.txt
 ```
 If you get errors for MySQL-pyhton install, make sure your MySQL database is running and you have mysql-config installed.
 
+# Settings per environment
+Due to the fact that environments could change settings (such as MySQL connection information), it is recommended you make your own settings.py file for django to use.
+
+To do so, go to /IdeasHubProject/settings and create a dev-{your_name}-settings.py file. Include this at the top:
+```
+from base-settings.py import *
+```
+
+See dev-derek-settings.py for example settings.
+
 # Running the server
 After setup, you can run the server by going to your virtual environment and activating it. Once activated, run:
 ```
 cd SJSUideasHub-Backend
-python manage.py runserver
+python manage.py makemigrations --settings=IdeasHubProject.settings.dev-{your_name}-settings.py
+python manage.py migrate --settings=IdeasHubProject.settings.dev-{your_name}-settings.py
+python manage.py runserver --settings=IdeasHubProject.settings.dev-{your_name}-settings.py
+
 ```
 
 [Next Page: Objects and Models](https://github.com/dereklopes/SJSUideasHub-Backend/wiki/Objects-Models)

@@ -35,6 +35,7 @@ This is subject to change. Best practice is to use constant defined for this URL
 	- ideaId (Int)
 * JSON Payload:
 	- Comment Object
+
 ## Authorization
 ### /authorize (POST)
 * Authroize a Google login
@@ -42,3 +43,12 @@ This is subject to change. Best practice is to use constant defined for this URL
 * Parameters:
 	- userId (String: Google Client ID)
     - token (String: Google Authorization Token)
+
+## Categories
+### /categories (GET)
+* Returns a list of all categories (used in sorting ideas)
+* Parameters: None
+### /categories (POST)
+* Post a new category (to be used in sorting ideas)
+* Parameters:
+	- title (String) - title of the category

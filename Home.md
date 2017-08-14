@@ -15,6 +15,3 @@ Check out projects and issues on github to find things to work on.
 
 Create a pull request after doing significant work!
 
-
-
-[Next Page: Setup (Linux/Mac)](https://github.com/dereklopes/SJSUideasHub-Backend/wiki/Setup-(Linux-Mac))

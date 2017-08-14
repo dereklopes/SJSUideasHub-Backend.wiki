@@ -19,5 +19,3 @@ Sometimes objects used in JSON payloads are synonymous for their respective Djan
     - ideaid (Int) : id of the idea this comment is attached to
     - comment (String) : comment body, user defined
     - author (String) : author of the comment in the form of an 	  SJSU email address
-
-[Next Page: Webservices]()

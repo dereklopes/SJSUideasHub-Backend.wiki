@@ -74,5 +74,3 @@ python manage.py migrate --settings=IdeasHubProject.settings.dev-{your_name}-set
 python manage.py runserver --settings=IdeasHubProject.settings.dev-{your_name}-settings.py
 
 ```
-
-[Next Page: Objects and Models](https://github.com/dereklopes/SJSUideasHub-Backend/wiki/Objects-Models)

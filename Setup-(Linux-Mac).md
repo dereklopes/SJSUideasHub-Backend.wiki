@@ -2,8 +2,9 @@
 This is a brief development environment setup process for Linux/Mac based machines. This will allow you to make and test local changes to the code.
 
 # Dependencies
-This project uses python version 2.7 and PIP. Have these installed (preferably through a repository manager) before setting up the project.
+This project uses python version 3.6.2 or 2.7.10 and PIP. Have these installed (preferably through a repository manager) before setting up the project.
 
+Note: If Python 2 breaks in any way, we will stop supporting it. Our production environment is controlled by us, so there is no need to support old versions of python.
 # Database
 We use MySQL. Currently there are no version requirements, so just use the latest. Have it up and running on localhost and default port. **This must be done before installing pip requirements**
 
@@ -40,6 +41,21 @@ We recommend also setting up a DB management tool like sequel pro.
 The best way to run the project is in a virtual environment.
 Run these commands to get set one set up:
 ```
+### PYTHON 3.6.2
+# Create a new virtualenv
+python3 -m venv YourEnvName
+# Activate the virtualenv
+cd YourEnvEame
+source bin/activate
+# Clone the source code
+git clone https://github.com/dereklopes/SJSUideasHub-Backend.git
+# Install project requirements
+cd SJSUideasHub-Backend/
+pip install -r requirements.txt
+```
+
+```
+### PYTHON 2.7.10
 # Install virtualenv
 sudo pip install virtualenv
 # Create a new virtualenv

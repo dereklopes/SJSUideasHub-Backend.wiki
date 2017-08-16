@@ -53,7 +53,7 @@ git clone https://github.com/dereklopes/SJSUideasHub-Backend.git
 cd SJSUideasHub-Backend/
 pip install -r requirements.txt
 ```
-If you get errors for MySQL-pyhton install, make sure your MySQL database is running and you have mysql-config installed.
+If you get errors for MySQL-pyhton install, make sure your MySQL database is running and you have mysql-config installed. If you still have errors, and you're running MacOS, try this: https://stackoverflow.com/a/12621216
 
 # Settings per environment
 Due to the fact that environments could change settings (such as MySQL connection information), it is recommended you make your own settings.py file for django to use.

@@ -20,12 +20,6 @@ CREATE DATABASE derkle$ideashub;
 ```
 The DB name can be customized as long as you use that throughout the rest of your settings.
 
-A dump of a testing database is included in the source code. You can create a new database based on this on your machine:
-```
-cd <YourEnvName>/SJSUideasHub-Backend
-mysql -u root 'derkle$ideashub' -p < ideashub.sql
-```
-
 From here, make sure django is configured correctly for your database, username, and password:
 
 1. Open SJSUideasHub-Backend/IdeasHubProject/settings.py

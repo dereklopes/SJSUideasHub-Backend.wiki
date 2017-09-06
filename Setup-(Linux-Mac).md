@@ -79,8 +79,8 @@ See dev-derek-settings.py for example settings.
 After setup, you can run the server by going to your virtual environment and activating it. Once activated, run:
 ```
 cd SJSUideasHub-Backend
-python manage.py makemigrations --settings=IdeasHubProject.settings.dev-{your_name}-settings.py
-python manage.py migrate --settings=IdeasHubProject.settings.dev-{your_name}-settings.py
-python manage.py runserver --settings=IdeasHubProject.settings.dev-{your_name}-settings.py
+python manage.py makemigrations --settings=IdeasHubProject.settings.dev_{your_name}_settings.py
+python manage.py migrate --settings=IdeasHubProject.settings.dev_{your_name}_settings.py
+python manage.py runserver --settings=IdeasHubProject.settings.dev_{your_name}_settings.py
 
 ```

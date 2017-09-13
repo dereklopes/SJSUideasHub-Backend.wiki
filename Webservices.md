@@ -48,7 +48,38 @@ This is subject to change. Best practice is to use constant defined for this URL
 ### /categories (GET)
 * Returns a list of all categories (used in sorting ideas)
 * Parameters: None
-### /categories (POST)
+### /categories (POST) (Dev only)
 * Post a new category (to be used in sorting ideas)
 * Parameters:
 	- title (String) - title of the category
+
+## Likes
+### /likes/idea (GET)
+* Get a list of likes for an idea, or check if a user has liked an idea
+* Parameters:
+	- ideaid (Int) - the id of an idea
+	- user (Int) - the id of a user
+* Returns:
+	- ideaid: IdeaLike objects (List)
+	- ideaid & user: True if user has liked idea (Bool)
+### /likes/idea (POST)
+* Add a like to an idea
+* Parameters:
+	- ideaid (Int) - the id of an idea
+	- user (Int) - the id of a user
+
+## User
+### /user (GET)
+* Get a user object
+* Parameters:
+	- userid (Int) - the id of a user
+	- email (String) - the email of a user
+	- name (String) - the name of a user
+* Returns:
+	- name: User objects with matching name (List)
+	- userid OR emailid: User object
+### /user (POST)
+* Create a new user
+* Parameters:
+	- email (String) - the email of a user
+	- name (String) - the name of a user

@@ -11,7 +11,7 @@ Sometimes objects used in JSON payloads are synonymous for their respective Djan
     - content (String) : idea body, user defined
     - date (String) : date the idea was posted
     - category (String) : category idea is sorted into, user's    		choice
-    - likes (Int) : number of likes the idea has
+    - likes (Like List) : a list of likes for the idea
     - author (String) : author of the comment in the form of an 	  SJSU email address
 ## Comment
 * Attributes:

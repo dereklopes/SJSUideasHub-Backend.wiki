@@ -84,3 +84,13 @@ python manage.py migrate --settings=IdeasHubProject.settings.dev_{your_name}_set
 python manage.py runserver --settings=IdeasHubProject.settings.dev_{your_name}_settings.py
 
 ```
+If at one point you change the models, you can run `makemigrations` and `migrate` again. If you need a full refresh and a fresh start, run the following:
+```
+mysql -u root -p
+drop database derkle$ideashub
+create database derkle$ideashub
+exit
+rm -f IdeasHub/migrations/0*.py
+python manage.py makemigrations
+python manage.py migrate
+```
